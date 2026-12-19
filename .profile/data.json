@@ -1,5 +1,5 @@
 {
- "key": "c4d72bc4",
+ "key": "7a42efa5",
  "stars": 0,
  "contributions": 43,
  "repos": 4,
@@ -137,7 +137,7 @@
    "url": "https://github.com/rustdesk/rustdesk",
    "text": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
    "fork": false,
-   "stars": 136360,
+   "stars": 136394,
    "language": "Rust",
    "topics": [
     "remote-control",
